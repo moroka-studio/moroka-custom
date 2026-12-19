@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0b12">
+<title>MOROKA CUSTOM</title>
+<style>
+:root{color-scheme:dark;--bg:#090910;--panel:rgba(255,255,255,.075);--line:rgba(255,255,255,.12);--muted:#9a98ad;--accent:#a78bfa}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#282044 0,transparent 42%),radial-gradient(ellipse at 100% 55%,#17233b 0,transparent 40%),var(--bg);color:#f7f5ff;font-family:Inter,system-ui,-apple-system,sans-serif;min-height:100vh;padding:env(safe-area-inset-top) 18px calc(92px + env(safe-area-inset-bottom));}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 2px 26px}.brand{font-size:13px;letter-spacing:3px;font-weight:800}.brand span{color:#b69aff}.status{font-size:11px;color:#b9b3ca;border:1px solid var(--line);border-radius:30px;padding:8px 11px;background:#ffffff08}
+h1{font-size:32px;line-height:1.08;margin:0 0 9px;letter-spacing:-1.2px}.sub{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 24px}
+.glass{background:linear-gradient(135deg,rgba(255,255,255,.105),rgba(255,255,255,.035));border:1px solid var(--line);box-shadow:0 18px 50px #0005,inset 0 1px #ffffff12;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border-radius:24px}
+.phone{height:230px;padding:13px;position:relative;overflow:hidden;margin-bottom:18px}.wallpaper{height:100%;border-radius:17px;background:linear-gradient(145deg,#7c3aed,#18234e);position:relative;overflow:hidden}.wallpaper:before{content:"";position:absolute;width:210px;height:210px;border-radius:50%;background:#ffffff25;filter:blur(1px);right:-35px;top:-70px}.wallpaper:after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;background:#09091045;left:-30px;bottom:-90px;filter:blur(5px)}.clock{position:absolute;top:27px;left:22px;font-size:42px;font-weight:300;letter-spacing:-2px}.date{position:absolute;top:75px;left:25px;font-size:12px;color:#ffffffc9}.dock{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:10px}.appdot{width:34px;height:34px;border-radius:12px;background:#ffffff38;border:1px solid #ffffff55;backdrop-filter:blur(8px)}
+.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:25px 2px 13px}.sectionhead h2{font-size:18px;margin:0}.hint{font-size:11px;color:var(--muted)}
+.palette{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.swatch{height:112px;border-radius:18px;border:1px solid #ffffff25;position:relative;overflow:hidden;cursor:pointer}.swatch b{position:absolute;bottom:11px;left:12px;font-size:12px;text-shadow:0 1px 8px #0008}.swatch:active{transform:scale(.98)}
+.action{width:100%;border:0;border-radius:16px;padding:16px;color:#fff;font-size:14px;font-weight:750;background:linear-gradient(110deg,#8b5cf6,#6366f1);box-shadow:0 8px 25px #7654df44;margin-top:15px}
+.note{font-size:11px;color:#88869a;line-height:1.5;margin:13px 3px 0}.tabbar{position:fixed;bottom:0;left:0;right:0;padding:12px 18px calc(12px + env(safe-area-inset-bottom));display:flex;justify-content:space-around;background:#101019d9;border-top:1px solid #ffffff14;backdrop-filter:blur(24px)}.tab{font-size:10px;color:#88869a;text-align:center;min-width:60px}.tab strong{display:block;font-size:19px;font-weight:500;margin-bottom:3px}.tab.active{color:#c4b5fd}
+.page{display:none}.page.active{display:block}.generator{padding:18px}.preview{height:155px;border-radius:17px;margin:12px 0 16px;background:linear-gradient(135deg,#8b5cf6,#172554)}.colors{display:flex;gap:12px}.colorbox{flex:1}.colorbox label{display:block;color:var(--muted);font-size:11px;margin-bottom:7px}.colorbox input{width:100%;height:42px;border:1px solid var(--line);background:transparent;border-radius:10px;padding:3px}
+.feature{padding:17px;margin-bottom:11px}.feature strong{font-size:14px}.feature p{font-size:12px;color:var(--muted);line-height:1.5;margin:7px 0 0}
+</style>
+</head>
+<body>
+<header><div class="brand">MOROKA <span>CUSTOM</span></div><div class="status">EARLY ACCESS · 0.1</div></header>
+<main>
+<section class="page active" id="home">
+<h1>Твой телефон.<br><span style="color:#b9a2ff">Твои правила.</span></h1><p class="sub">Настрой внешний вид устройства под себя.</p>
+<div class="phone glass"><div class="wallpaper" id="heroWall"><div class="clock">09:41</div><div class="date">Пятница, 20 декабря</div><div class="dock"><i class="appdot"></i><i class="appdot"></i><i class="appdot"></i><i class="appdot"></i></div></div></div>
+<div class="sectionhead"><h2>Обои</h2><span class="hint">КОЛЛЕКЦИЯ</span></div>
+<div class="palette">
+<div class="swatch" data-a="#7c3aed" data-b="#172554" style="background:linear-gradient(135deg,#7c3aed,#172554)"><b>Violet haze</b></div>
+<div class="swatch" data-a="#0f766e" data-b="#111827" style="background:linear-gradient(135deg,#0f766e,#111827)"><b>Deep ocean</b></div>
+<div class="swatch" data-a="#db2777" data-b="#312e81" style="background:linear-gradient(135deg,#db2777,#312e81)"><b>Neon dusk</b></div>
+<div class="swatch" data-a="#d97706" data-b="#451a03" style="background:linear-gradient(135deg,#d97706,#451a03)"><b>Amber glow</b></div>
+</div>
+<button class="action" onclick="applyWallpaper()">Установить выбранные обои</button>
+<p class="note">Обои применяются к экрану устройства. Макет часов в приложении — предварительный просмотр.</p>
+</section>
+<section class="page" id="studio">
+<h1>Градиентная<br><span style="color:#b9a2ff">студия.</span></h1><p class="sub">Собери собственные обои в пару касаний.</p>
+<div class="glass generator"><div class="preview" id="preview"></div><div class="colors"><div class="colorbox"><label>ЦВЕТ 1</label><input type="color" id="c1" value="#8b5cf6"></div><div class="colorbox"><label>ЦВЕТ 2</label><input type="color" id="c2" value="#172554"></div></div><button class="action" onclick="applyWallpaper()">Установить на экран</button></div>
+</section>
+<section class="page" id="about">
+<h1>MOROKA<br><span style="color:#b9a2ff">CUSTOM.</span></h1><p class="sub">Персонализация Android от MOROKA STUDIO.</p>
+<div class="glass feature"><strong>Glass interface</strong><p>Полупрозрачные панели, мягкие градиенты и тёмная цветовая схема.</p></div>
+<div class="glass feature"><strong>Wallpaper studio</strong><p>Выбирай готовые градиенты или создавай собственные и устанавливай их как обои.</p></div>
+<div class="glass feature"><strong>Что дальше</strong><p>Нативные темы, дополнительные пресеты и новые инструменты персонализации появятся в следующих версиях.</p></div>
+<p class="note">Версия 0.1.0 · Разработчик: MOROKA STUDIO</p>
+</section>
+</main>
+<nav class="tabbar"><div class="tab active" data-page="home"><strong>⌂</strong>Главная</div><div class="tab" data-page="studio"><strong>✳</strong>Студия</div><div class="tab" data-page="about"><strong>◈</strong>О проекте</div></nav>
+<script>
+let selectedA="#7c3aed",selectedB="#172554";
+const hero=document.getElementById('heroWall'),preview=document.getElementById('preview');
+function setGradient(a,b){selectedA=a;selectedB=b;hero.style.background='linear-gradient(145deg,'+a+','+b+')';preview.style.background='linear-gradient(135deg,'+a+','+b+')';document.getElementById('c1').value=a;document.getElementById('c2').value=b}
+document.querySelectorAll('.swatch').forEach(el=>el.addEventListener('click',()=>setGradient(el.dataset.a,el.dataset.b)));
+['c1','c2'].forEach(id=>document.getElementById(id).addEventListener('input',()=>setGradient(document.getElementById('c1').value,document.getElementById('c2').value)));
+function applyWallpaper(){if(window.Moroka&&Moroka.applyGradient){Moroka.applyGradient(selectedA,selectedB)}else{alert('Эта функция доступна в Android-приложении.')}}
+document.querySelectorAll('.tab').forEach(tab=>tab.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));tab.classList.add('active');document.getElementById(tab.dataset.page).classList.add('active')}));
+setGradient(selectedA,selectedB);
+</script>
+</body></html>
